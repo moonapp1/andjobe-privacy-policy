@@ -1,0 +1,14 @@
+ANDJOBE: Zombie World · Clement007
+Updated: 25 November 2026
+
+This policy covers the first Google Play release, with offline campaign and Event practice against a bot. It has no accounts, online matches, advertising or real-money purchases.
+
+Progress and settings are stored on your device. This version does not send gameplay data or device identifiers to our servers and does not use advertising or remote analytics services. It does not request access to your contacts, location, camera or microphone. We do not sell personal data.
+
+You can delete local data using Android Settings → Apps → ANDJOBE → Storage → Clear data, or uninstall the game. This removes progress. Google Play may process installation and diagnostic information under Google's own privacy policy and your device settings.
+
+If you email support, we use your address and message to answer your request. We retain this correspondence while needed for support; you can request its deletion by email, subject to applicable legal retention requirements.
+
+Privacy and support: clementzidane4@gmail.com
+Developer: Clement007
+We will update this policy before enabling services that change how data is handled.
