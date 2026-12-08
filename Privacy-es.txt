@@ -1,14 +1,43 @@
+Política de privacidad
+
 ANDJOBE: Zombie World · Clement007
-Actualizado: 25 de noviembre de 2026
 
-Esta política corresponde al primer lanzamiento en Google Play, con una campaña sin conexión y práctica de Event contra un bot. No incluye cuentas, partidas en línea, anuncios ni compras con dinero real.
+Actualizada: 8 de diciembre de 2026
 
-El progreso y los ajustes se guardan en tu dispositivo. Esta versión no envía datos de juego ni identificadores del dispositivo a nuestros servidores y no utiliza servicios publicitarios ni de análisis remoto. No solicita acceso a tus contactos, ubicación, cámara ni micrófono. No vendemos datos personales.
+Acerca del juego
 
-Puedes borrar los datos locales desde Ajustes de Android → Aplicaciones → ANDJOBE → Almacenamiento → Borrar datos, o desinstalando el juego. Se perderá el progreso. Google Play puede tratar información de instalación y diagnóstico según su propia política de privacidad y los ajustes de tu dispositivo.
+Esta política se aplica a la versión de Google Play de ANDJOBE: Zombie World (com.andjobe.benzombie), desarrollada por Clement007: la campaña, las prácticas Event contra un bot y las bonificaciones publicitarias opcionales. Está dirigida a adolescentes y adultos de 13 años o más. Esta versión no tiene cuentas de juego, partidas en línea ni compras con dinero real.
 
-Si contactas con soporte por correo, usaremos tu dirección y tu mensaje para responder. Conservaremos esa correspondencia mientras sea necesaria para atenderte. Puedes solicitar su eliminación por correo, sujeta a las obligaciones legales de conservación aplicables.
+El progreso y los ajustes se guardan en tu dispositivo. No subimos la partida guardada a un servidor del desarrollador. El juego no solicita tu fecha de nacimiento ni acceso a contactos, ubicación precisa, cámara o micrófono.
 
-Privacidad y soporte: clementzidane4@gmail.com
-Desarrollador: Clement007
-Actualizaremos esta política antes de activar servicios que cambien el tratamiento de los datos.
+Publicidad y datos enviados a Google
+
+Google AdMob (Google Mobile Ads SDK) proporciona anuncios intersticiales bonificados. Antes de cada anuncio puedes aceptar o rechazar una oferta con una recompensa indicada. Rechazarla no impide jugar normalmente.
+
+Al iniciar la aplicación, Google User Messaging Platform (UMP) comprueba el estado de los mensajes de privacidad aplicables. Cuando UMP permite solicitar anuncios, el SDK publicitario se inicia y precarga un anuncio, incluso antes de que decidas verlo. Rechazar una oferta no desactiva por sí solo el tratamiento de datos del SDK.
+
+Google puede recopilar y compartir tu dirección IP (que puede indicar la ubicación aproximada), interacciones con la aplicación y los anuncios, registros de fallos y diagnósticos de rendimiento, e identificadores aplicables del dispositivo o la aplicación, como el ID de conjunto de aplicaciones. Se utilizan para publicar y medir anuncios, realizar análisis y prevenir fraudes. UMP gestiona el estado de los mensajes de privacidad y las opciones disponibles. Los datos del SDK se envían a Google aunque no operemos un servidor de cuentas o de análisis del juego. Google Mobile Ads cifra sus datos en tránsito mediante TLS.
+
+Restricciones y opciones de privacidad
+
+Para todos los jugadores configuramos el tratamiento publicitario restringido por edad, anuncios no personalizados, sin remarketing y el filtro de contenido publicitario más restrictivo. Los identificadores propios del editor están desactivados y se excluye el permiso del identificador publicitario de Android. Esto no elimina todo tratamiento del SDK: todavía se pueden tratar direcciones IP, diagnósticos y otros identificadores aplicables.
+
+Cuando se requiere un mensaje de privacidad, UMP lo gestiona antes de cargar anuncios. Las opciones disponibles se pueden reabrir en el juego: Ajustes → Privacidad → Opciones de privacidad de anuncios. Con el tratamiento actual para menores de la edad de consentimiento aplicado a todos, UMP puede no solicitar consentimiento ni ofrecer un formulario. No se recopila la fecha de nacimiento. Esta configuración no significa que el juego esté dirigido a menores de 13 años.
+
+Consulta el tratamiento, la conservación y los controles de Google en https://policies.google.com/privacy y https://policies.google.com/technologies/ads.
+
+Asistencia y conservación
+
+Si nos escribes, recibimos tu dirección de correo, mensaje y los archivos que decidas adjuntar. Usamos esta correspondencia para responder y la conservamos mientras sea necesaria para la asistencia o las obligaciones legales aplicables. No envíes contraseñas, documentos de identidad ni información sensible ajena a la consulta.
+
+El progreso local permanece en el dispositivo hasta que borres los datos o desinstales la aplicación. Google conserva los datos del SDK según sus propias políticas; no podemos prometer un plazo fijo ni eliminar todos los registros de Google. Google Play también trata información de instalación y diagnóstico según las políticas de Google y los ajustes del dispositivo.
+
+Eliminar datos o enviar una solicitud de privacidad
+
+Para borrar el progreso y los ajustes locales: Ajustes de Android → Aplicaciones → ANDJOBE → Almacenamiento → Borrar datos, o desinstala el juego. Perderás el progreso local. No hay una cuenta de juego que eliminar.
+
+Para solicitar la eliminación de correspondencia de asistencia u otros datos personales en poder de Clement007, escribe a clementzidane4@gmail.com con el asunto «ANDJOBE: eliminación de datos». Usa la dirección con la que contactaste con asistencia e identifica la correspondencia. Este canal está disponible para todos los jugadores. Podemos pedir información necesaria para localizar los datos y verificar su titularidad; no envíes documentos de identidad salvo que se explique por separado una necesidad justificada.
+
+Eliminamos los datos bajo nuestro control que ya no sean necesarios, salvo los que deban conservarse por obligaciones legales o prevención legítima de abusos; explicaremos estas excepciones en la respuesta. Borrar la aplicación o escribirnos no elimina automáticamente los registros publicitarios de Google. Para los datos controlados por Google, utiliza sus controles de privacidad. Podemos explicar qué datos tenemos y ayudarte a identificar la vía adecuada para una solicitud.
+
+Privacidad y asistencia: clementzidane4@gmail.com. Desarrollador: Clement007. Actualizamos esta política cuando cambian las prácticas de datos del juego.

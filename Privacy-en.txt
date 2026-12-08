@@ -1,14 +1,43 @@
+Privacy policy
+
 ANDJOBE: Zombie World · Clement007
-Updated: 25 November 2026
 
-This policy covers the first Google Play release, with offline campaign and Event practice against a bot. It has no accounts, online matches, advertising or real-money purchases.
+Updated: 8 December 2026
 
-Progress and settings are stored on your device. This version does not send gameplay data or device identifiers to our servers and does not use advertising or remote analytics services. It does not request access to your contacts, location, camera or microphone. We do not sell personal data.
+About this game
 
-You can delete local data using Android Settings → Apps → ANDJOBE → Storage → Clear data, or uninstall the game. This removes progress. Google Play may process installation and diagnostic information under Google's own privacy policy and your device settings.
+This policy covers the Google Play version of ANDJOBE: Zombie World (com.andjobe.benzombie), developed by Clement007: the campaign, Event practice against a bot and optional advertising bonuses. The intended audience is teenagers and adults aged 13 and over. There are no game accounts, online matches or real-money purchases in this version.
 
-If you email support, we use your address and message to answer your request. We retain this correspondence while needed for support; you can request its deletion by email, subject to applicable legal retention requirements.
+Progress and settings are saved on your device. We do not upload your save file to a developer server. The game does not ask for your date of birth or access to contacts, precise location, camera or microphone.
 
-Privacy and support: clementzidane4@gmail.com
-Developer: Clement007
-We will update this policy before enabling services that change how data is handled.
+Advertising and data sent to Google
+
+Google AdMob (Google Mobile Ads SDK) provides rewarded interstitial ads. Before each display, you can accept or decline an offer with a stated in-game reward. Declining does not block ordinary play.
+
+At app startup, Google User Messaging Platform (UMP) checks the applicable privacy-message status. When UMP allows ad requests, the ads SDK initializes and preloads an ad, even before you choose to watch one. Declining an ad offer does not itself switch off SDK data processing.
+
+Google may collect and share your IP address (which can indicate approximate location), app/ad interactions, crash logs and performance diagnostics, and applicable device/app identifiers such as app set ID. These support ad delivery and measurement, analytics and fraud prevention. UMP handles privacy-message status and available choices. SDK data is sent to Google, even though we do not operate an account or gameplay analytics server. Google Mobile Ads encrypts its data in transit using TLS.
+
+Restrictions and privacy choices
+
+For every player, we configure age-restricted ad treatment, non-personalized ads, no remarketing and the most restrictive ad content setting. Publisher first-party IDs are disabled and the Android advertising ID permission is excluded. These settings do not eliminate all SDK data processing: IP addresses, diagnostics and other applicable identifiers may still be processed.
+
+Where a privacy message is required, UMP handles it before ads can load. Available choices can be reopened in the game under Settings → Privacy → Ad privacy choices. With the current under-age treatment applied to all players, UMP may not request consent or offer a form. No date of birth is collected. This treatment does not mean the game is intended for children under 13.
+
+For Google’s data handling, retention and controls, see https://policies.google.com/privacy and https://policies.google.com/technologies/ads.
+
+Support and retention
+
+If you email us, we receive your email address, message and anything you choose to attach. We use this correspondence to answer your request and retain it while needed for support or applicable legal obligations. Please do not send passwords, identity documents or unrelated sensitive information.
+
+Local progress remains on your device until you clear it or remove the app. Google retains SDK data under its own policies; we cannot promise a fixed retention period or erase every record held by Google. Google Play also handles installation and diagnostic information under Google’s policies and your device settings.
+
+Delete data or send a privacy request
+
+To delete local progress and settings, use Android Settings → Apps → ANDJOBE → Storage → Clear data, or uninstall the game. This removes your local progress. There is no game account to delete.
+
+To request deletion of support correspondence or other personal data held by Clement007, email clementzidane4@gmail.com with the subject “ANDJOBE data deletion”. Send the request from the address used for support and identify the correspondence you want deleted. This request channel is available to all players. We may ask for information needed to locate the request and verify ownership; do not send an identity document unless a justified need is separately explained.
+
+We delete data under our control that is no longer needed, except information we must retain for legal obligations or legitimate abuse prevention. Where such retention applies, we explain it in our response. Clearing the app or emailing us does not automatically erase Google’s advertising records. Use Google’s privacy controls for data Google controls; we can explain which data we hold and help identify the relevant route for a request.
+
+Privacy and support: clementzidane4@gmail.com. Developer: Clement007. We update this policy when the game’s data practices change.
