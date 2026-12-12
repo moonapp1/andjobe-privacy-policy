@@ -1,6 +1,6 @@
 # ANDJOBE: Zombie World — Privacy policy
 
-Public privacy policy for the Google Play version of **ANDJOBE: Zombie World**, developed by **Clement007**, including optional Google AdMob advertising rewards.
+Public privacy policy for **ANDJOBE: Zombie World**, developed by **Clement007**.
 
 **Public policy:** https://moonapp1.github.io/andjobe-privacy-policy/
 
@@ -10,6 +10,6 @@ Available in [English](https://moonapp1.github.io/andjobe-privacy-policy/#en), [
 
 Privacy and support: **clementzidane4@gmail.com**.
 
-Policy date: **8 December 2026**. This expanded public policy describes the same advertising configuration as the shorter in-game policy dated 7 December 2026, with additional explanations of ad preloading, data retention and deletion requests. It replaces the previous policy for a release without advertising. Each `Privacy-*.txt` contains the corresponding full public policy; `index.html` serves the same text on GitHub Pages.
+Policy date: **12 December 2026**. Scope: players aged 13+, local campaign saves, Event practice against a bot, optional rewarded advertising through Google Mobile Ads and UMP, and optional crystal purchases through Google Play Billing and Unity IAP. The policy describes local receipt verification, purchase delivery records, Unity IAP purchase reporting, retention and deletion requests. No game account is required. Consumed purchases are not restored by clearing local data or switching devices.
 
-Scope: players aged 13+, local campaign saves, Event practice against a bot, no game accounts or real-money purchases, Google Mobile Ads and UMP. This repository contains only the policy and its static website, with no game source code, signing keys, forms, external scripts, analytics or third-party fonts. GitHub handles website access under its own privacy statement, linked in the page footer.
+Each `Privacy-*.txt` contains the corresponding full public policy; `index.html` serves the same text on GitHub Pages. This repository contains only the policy and its static website, with no game source code, signing keys, forms, external scripts, analytics or third-party fonts. GitHub handles website access under its own privacy statement, linked in the page footer.

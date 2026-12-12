@@ -1,22 +1,35 @@
 Privacy policy
 
 ANDJOBE: Zombie World · Clement007
+Updated: 12 December 2026
 
-Updated: 8 December 2026
+Delete data or send a privacy request
 
 About this game
 
-This policy covers the Google Play version of ANDJOBE: Zombie World (com.andjobe.benzombie), developed by Clement007: the campaign, Event practice against a bot and optional advertising bonuses. The intended audience is teenagers and adults aged 13 and over. There are no game accounts, online matches or real-money purchases in this version.
+This policy covers the Google Play version of ANDJOBE: Zombie World (com.andjobe.benzombie), developed by Clement007: the campaign, Event practice against a bot, optional advertising bonuses and optional purchases of consumable crystal packs through Google Play. The intended audience is teenagers and adults aged 13 and over. There are no game accounts or online matches in this version.
 
 Progress and settings are saved on your device. We do not upload your save file to a developer server. The game does not ask for your date of birth or access to contacts, precise location, camera or microphone.
 
 Advertising and data sent to Google
 
-Google AdMob (Google Mobile Ads SDK) provides rewarded interstitial ads. Before each display, you can accept or decline an offer with a stated in-game reward. Declining does not block ordinary play.
+Google AdMob (Google Mobile Ads SDK) provides rewarded ads. Before each display, you can accept or decline an offer with a stated in-game reward. Declining does not block ordinary play.
 
 At app startup, Google User Messaging Platform (UMP) checks the applicable privacy-message status. When UMP allows ad requests, the ads SDK initializes and preloads an ad, even before you choose to watch one. Declining an ad offer does not itself switch off SDK data processing.
 
 Google may collect and share your IP address (which can indicate approximate location), app/ad interactions, crash logs and performance diagnostics, and applicable device/app identifiers such as app set ID. These support ad delivery and measurement, analytics and fraud prevention. UMP handles privacy-message status and available choices. SDK data is sent to Google, even though we do not operate an account or gameplay analytics server. Google Mobile Ads encrypts its data in transit using TLS.
+
+Purchases, Google Play Billing and Unity IAP
+
+Optional crystal packs are purchased through Google Play using Unity In-App Purchasing (IAP). Google handles checkout and payment information; the game does not receive your card number or payment-account credentials. Google Play provides product, transaction and purchase-receipt information so the game can verify and deliver a purchase.
+
+The game verifies Google purchase signatures locally. Your device stores the purchased product, quantity, crystal delivery status, campaign and a hash of the purchase token to prevent duplicate delivery. Original receipts and tokens are not written to the game logs. There is no developer purchase-validation server or cloud-save service. Unfinished purchases can be retrieved from Google Play; consumed crystal packs and local progress are not automatically restored after clearing data or moving to a different device.
+
+Unity IAP 5.4 and later includes its own purchase-event reporting, separate from the game analytics code. Its SDK may send purchase-flow interactions, product and transaction details, Google purchase payloads, app/device or installation identifiers, technical information and IP-derived approximate location to Unity for purchase functionality, reporting and analytics. The integration uses the Google Play store; direct-to-consumer payment providers are not configured. Disabling personalized Google ads does not disable Unity IAP data processing.
+
+Data sent by the billing SDK uses encrypted transport. Google and Unity retain the data they receive under their own policies. Clearing game data or sending a support request to Clement007 does not automatically delete records controlled by Google or Unity. For their processing, retention and privacy-request routes, see Google’s privacy policy and the Unity Game Player and App User Privacy Policy linked below.
+
+Unity: Game Player and App User Privacy Policy.
 
 Restrictions and privacy choices
 
@@ -24,7 +37,7 @@ For every player, we configure age-restricted ad treatment, non-personalized ads
 
 Where a privacy message is required, UMP handles it before ads can load. Available choices can be reopened in the game under Settings → Privacy → Ad privacy choices. With the current under-age treatment applied to all players, UMP may not request consent or offer a form. No date of birth is collected. This treatment does not mean the game is intended for children under 13.
 
-For Google’s data handling, retention and controls, see https://policies.google.com/privacy and https://policies.google.com/technologies/ads.
+For Google’s data handling, retention and controls, see policies.google.com/privacy and policies.google.com/technologies/ads.
 
 Support and retention
 
