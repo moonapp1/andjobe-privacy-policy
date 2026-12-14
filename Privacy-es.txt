@@ -1,13 +1,13 @@
 Política de privacidad
 
 ANDJOBE: Zombie World · Clement007
-Actualizada: 12 de diciembre de 2026
+Actualizada: 14 de diciembre de 2026
 
 Eliminar datos o enviar una solicitud de privacidad
 
 Acerca del juego
 
-Esta política cubre la versión de Google Play de ANDJOBE: Zombie World (com.andjobe.benzombie), desarrollada por Clement007: la campaña, las prácticas de Event contra un bot, las recompensas publicitarias opcionales y las compras opcionales de paquetes consumibles de cristales mediante Google Play. El público previsto son adolescentes y adultos de 13 años o más. Esta versión no tiene cuentas de juego ni partidas en línea.
+Esta política cubre la versión de Google Play de ANDJOBE: Zombie World (com.andjobe.benzombie), desarrollada por Clement007: la campaña, las prácticas de Event contra un bot, las partidas en línea opcionales de Event, las recompensas publicitarias opcionales y las compras opcionales de paquetes consumibles de cristales mediante Google Play. El público previsto son adolescentes y adultos de 13 años o más. La campaña y las prácticas contra el bot funcionan sin cuenta. Las partidas en línea de Event requieren iniciar sesión con Google o un código de invitación.
 
 El progreso y los ajustes se guardan en tu dispositivo. No subimos la partida guardada a un servidor del desarrollador. El juego no solicita tu fecha de nacimiento ni acceso a contactos, ubicación precisa, cámara o micrófono.
 
@@ -17,7 +17,21 @@ Google AdMob (Google Mobile Ads SDK) ofrece anuncios con recompensa. Antes de ca
 
 Al iniciar la aplicación, Google User Messaging Platform (UMP) comprueba el estado de los mensajes de privacidad aplicables. Cuando UMP permite solicitar anuncios, el SDK publicitario se inicia y precarga un anuncio, incluso antes de que decidas verlo. Rechazar una oferta no desactiva por sí solo el tratamiento de datos del SDK.
 
-Google puede recopilar y compartir tu dirección IP (que puede indicar la ubicación aproximada), interacciones con la aplicación y los anuncios, registros de fallos y diagnósticos de rendimiento, e identificadores aplicables del dispositivo o la aplicación, como el ID de conjunto de aplicaciones. Se utilizan para publicar y medir anuncios, realizar análisis y prevenir fraudes. UMP gestiona el estado de los mensajes de privacidad y las opciones disponibles. Los datos del SDK se envían a Google aunque no operemos un servidor de cuentas o de análisis del juego. Google Mobile Ads cifra sus datos en tránsito mediante TLS.
+Google puede recopilar y compartir tu dirección IP (que puede indicar la ubicación aproximada), interacciones con la aplicación y los anuncios, registros de fallos y diagnósticos de rendimiento, e identificadores aplicables del dispositivo o la aplicación, como el ID de conjunto de aplicaciones. Se utilizan para publicar y medir anuncios, realizar análisis y prevenir fraudes. UMP gestiona el estado de los mensajes de privacidad y las opciones disponibles. Estos datos del SDK se envían a Google y son independientes de nuestro servidor de Event, descrito más abajo. Google Mobile Ads cifra sus datos en tránsito mediante TLS.
+
+Event en línea, inicio de sesión con Google, notificaciones y estadísticas
+
+Iniciar sesión es opcional y solo sirve para las partidas en línea de Event, la clasificación y las recompensas de temporada. La campaña, el saldo y el inventario permanecen en tu dispositivo y no se suben ni se restauran mediante la cuenta.
+
+El inicio de sesión con Google usa Android Credential Manager y Firebase Authentication. Google trata el identificador de tu cuenta de Google, correo electrónico, nombre, foto de perfil y datos técnicos del inicio de sesión. Nuestro servidor comprueba el token y guarda un hash irreversible del ID de usuario de Firebase vinculado a un ID de jugador aleatorio. No guarda tu correo, nombre ni foto.
+
+Nuestro servidor de Event guarda tu ID de jugador, número público de jugador, victorias, empates, derrotas, puntos, identificadores de partidas y recompensas de temporada, incluida su entrega y un identificador aleatorio de la campaña que las recibió. El número y los resultados aparecen en la clasificación. Durante una partida, tu rival recibe el aspecto de tu héroe y tus acciones. Clement007 opera el servidor en el alojamiento de Contabo en Singapur. La dirección IP se usa temporalmente en memoria para limitar abusos; no conservamos un registro de solicitudes con direcciones IP.
+
+Las notificaciones de duelo son opcionales y usan Firebase Cloud Messaging. Si las permites, Google crea un token del dispositivo y nuestro servidor lo guarda con tu ID de jugador para entregar invitaciones. El token no se usa si no se ha renovado en 30 días. Puedes desactivarlas en el juego o en los ajustes de Android.
+
+Las estadísticas de juego están desactivadas de forma predeterminada. Si las activas en Ajustes, el juego envía contadores, como sesiones, niveles iniciados y partidas, sin tu nombre, correo, número o ID de jugador ni token del dispositivo. El servidor conserva solo totales diarios de todos los jugadores. Al desactivarlas se detiene el envío y se borran los contadores pendientes del dispositivo. Los totales no pueden vincularse contigo, por lo que no se eliminan con la cuenta.
+
+Los datos se cifran en tránsito. Los perfiles, resultados y registros de recompensas de Event no tienen una fecha de eliminación automática: los conservamos mientras sean necesarios para las temporadas y la entrega de recompensas, o hasta que solicites su eliminación. Google conserva los datos de Firebase según sus propias políticas.
 
 Compras, Google Play Billing y Unity IAP
 
@@ -47,7 +61,9 @@ El progreso local permanece en el dispositivo hasta que borres los datos o desin
 
 Eliminar datos o enviar una solicitud de privacidad
 
-Para borrar el progreso y los ajustes locales: Ajustes de Android → Aplicaciones → ANDJOBE → Almacenamiento → Borrar datos, o desinstala el juego. Perderás el progreso local. No hay una cuenta de juego que eliminar.
+Para borrar el progreso y los ajustes locales: Ajustes de Android → Aplicaciones → ANDJOBE → Almacenamiento → Borrar datos, o desinstala el juego. Perderás el progreso local. Esto no elimina una cuenta de Event; consulta el párrafo siguiente.
+
+Para eliminar tu cuenta de Event, abre los ajustes del juego o la página de eliminación de cuenta y escríbenos desde la dirección de Google vinculada, con tu número de jugador si lo conoces. Tras verificar la titularidad, eliminamos el perfil de Event, el vínculo con Firebase, la clasificación, los registros de recompensas y el registro de notificaciones. Las solicitudes se tramitan manualmente. https://13-140-70-25.sslip.io/account-deletion
 
 Para solicitar la eliminación de correspondencia de asistencia u otros datos personales en poder de Clement007, escribe a clementzidane4@gmail.com con el asunto «ANDJOBE: eliminación de datos». Usa la dirección con la que contactaste con asistencia e identifica la correspondencia. Este canal está disponible para todos los jugadores. Podemos pedir información necesaria para localizar los datos y verificar su titularidad; no envíes documentos de identidad salvo que se explique por separado una necesidad justificada.
 

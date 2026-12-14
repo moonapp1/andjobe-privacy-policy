@@ -1,13 +1,13 @@
 Privacy policy
 
 ANDJOBE: Zombie World · Clement007
-Updated: 12 December 2026
+Updated: 14 December 2026
 
 Delete data or send a privacy request
 
 About this game
 
-This policy covers the Google Play version of ANDJOBE: Zombie World (com.andjobe.benzombie), developed by Clement007: the campaign, Event practice against a bot, optional advertising bonuses and optional purchases of consumable crystal packs through Google Play. The intended audience is teenagers and adults aged 13 and over. There are no game accounts or online matches in this version.
+This policy covers the Google Play version of ANDJOBE: Zombie World (com.andjobe.benzombie), developed by Clement007: the campaign, Event practice against a bot, optional online Event matches, optional advertising bonuses and optional purchases of consumable crystal packs through Google Play. The intended audience is teenagers and adults aged 13 and over. The campaign and bot practice work without an account. Online Event matches require Google sign-in or an invitation code.
 
 Progress and settings are saved on your device. We do not upload your save file to a developer server. The game does not ask for your date of birth or access to contacts, precise location, camera or microphone.
 
@@ -17,7 +17,21 @@ Google AdMob (Google Mobile Ads SDK) provides rewarded ads. Before each display,
 
 At app startup, Google User Messaging Platform (UMP) checks the applicable privacy-message status. When UMP allows ad requests, the ads SDK initializes and preloads an ad, even before you choose to watch one. Declining an ad offer does not itself switch off SDK data processing.
 
-Google may collect and share your IP address (which can indicate approximate location), app/ad interactions, crash logs and performance diagnostics, and applicable device/app identifiers such as app set ID. These support ad delivery and measurement, analytics and fraud prevention. UMP handles privacy-message status and available choices. SDK data is sent to Google, even though we do not operate an account or gameplay analytics server. Google Mobile Ads encrypts its data in transit using TLS.
+Google may collect and share your IP address (which can indicate approximate location), app/ad interactions, crash logs and performance diagnostics, and applicable device/app identifiers such as app set ID. These support ad delivery and measurement, analytics and fraud prevention. UMP handles privacy-message status and available choices. This SDK data is sent to Google and is separate from our Event server described below. Google Mobile Ads encrypts its data in transit using TLS.
+
+Online Event, Google sign-in, notifications and statistics
+
+Signing in is optional and is used only for online Event matches, the season ranking and season rewards. Your campaign, balance and inventory stay on your device and are not uploaded or restored through your account.
+
+Google sign-in uses Android Credential Manager and Firebase Authentication. Google processes your Google account identifier, email address, name, profile picture and technical sign-in data. Our server checks the sign-in token and stores a one-way hash of the Firebase user ID linked to a random player ID. It does not store your email address, name or picture.
+
+Our Event server stores your player ID, public player number, wins, draws, losses, points, match identifiers and season rewards, including whether a reward was delivered and a random identifier of the campaign that received it. The player number and results are shown in the leaderboard. During a match, your opponent receives your hero’s appearance and your match actions. The server is operated by Clement007 on Contabo hosting in Singapore. Your IP address is used temporarily in memory to limit abusive requests; we do not keep a request log of IP addresses.
+
+Duel notifications are optional and use Firebase Cloud Messaging. If you allow them, Google creates a device token and our server stores it with your player ID to deliver duel invitations. The token is not used if it has not been refreshed for 30 days. You can turn notifications off in the game or Android settings.
+
+Gameplay statistics are off by default. If you turn on sharing in Settings, the game sends counters such as sessions, levels started and matches, without your name, email, player number, player ID or device token. Our server keeps only daily totals for all players. Turning the setting off stops sending and clears unsent counters on the device. Daily totals cannot be linked to you and are therefore not deleted with your account.
+
+Data is encrypted in transit. Event profiles, results and reward records do not have an automatic deletion date: we keep them while needed to run seasons and deliver rewards, or until you ask us to delete them. Google keeps Firebase data under its own policies.
 
 Purchases, Google Play Billing and Unity IAP
 
@@ -47,7 +61,9 @@ Local progress remains on your device until you clear it or remove the app. Goog
 
 Delete data or send a privacy request
 
-To delete local progress and settings, use Android Settings → Apps → ANDJOBE → Storage → Clear data, or uninstall the game. This removes your local progress. There is no game account to delete.
+To delete local progress and settings, use Android Settings → Apps → ANDJOBE → Storage → Clear data, or uninstall the game. This removes your local progress. It does not delete an Event account; see the next paragraph.
+
+To delete your Event account, open Settings in the game or the account deletion page and email us from the linked Google address, including your player number if you know it. After verifying ownership, we remove the Event profile, Firebase link, ranking, reward records and notification registration. Requests are handled manually. https://13-140-70-25.sslip.io/account-deletion
 
 To request deletion of support correspondence or other personal data held by Clement007, email clementzidane4@gmail.com with the subject “ANDJOBE data deletion”. Send the request from the address used for support and identify the correspondence you want deleted. This request channel is available to all players. We may ask for information needed to locate the request and verify ownership; do not send an identity document unless a justified need is separately explained.
 
