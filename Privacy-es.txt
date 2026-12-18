@@ -1,7 +1,7 @@
 Política de privacidad
 
 ANDJOBE: Zombie World · Clement007
-Actualizada: 18 de diciembre de 2026
+Actualizada: 19 de diciembre de 2026
 
 Eliminar datos o enviar una solicitud de privacidad
 
@@ -27,7 +27,7 @@ Si juegas como invitado, el juego crea una clave de instalación aleatoria, la g
 
 El inicio de sesión con Google usa Android Credential Manager y Firebase Authentication. Google trata el identificador de tu cuenta de Google, correo electrónico, nombre, foto de perfil y datos técnicos del inicio de sesión. Nuestro servidor comprueba el token y guarda un hash irreversible del ID de usuario de Firebase vinculado a un ID de jugador aleatorio. No guarda tu correo, nombre ni foto.
 
-Nuestro servidor de Event guarda tu ID de jugador, número público, mejor tiempo de supervivencia en milisegundos, oleada alcanzada, orden de recepción de los resultados y recompensas de temporada, incluida su entrega y un identificador aleatorio de la campaña que las recibió. Los datos del intento en curso se guardan temporalmente en memoria. En la clasificación cualquiera puede ver el número público, el puesto, el tiempo, la oleada y el premio en cristales; no se muestran correos, claves ni ID de acceso. Clement007 opera el servidor en el alojamiento de Contabo en Singapur. La dirección IP se usa temporalmente en memoria para limitar abusos; no conservamos un registro de solicitudes con direcciones IP.
+Nuestro servidor de Event guarda tu ID de jugador, número público, el nombre que elijas para la clasificación, mejor tiempo de supervivencia en milisegundos, oleada alcanzada, orden de recepción de los resultados y recompensas de temporada, incluida su entrega y un identificador aleatorio de la campaña que las recibió. Los datos del intento en curso se guardan temporalmente en memoria. En la clasificación cualquiera puede ver el nombre o el número público, el puesto, el tiempo, la oleada y el premio en cristales; no se muestran correos, claves ni ID de acceso. Los nombres pasan por un filtro de palabras ofensivas y podemos ocultar un nombre que incumpla las reglas. Clement007 opera el servidor en el alojamiento de Contabo en Singapur. La dirección IP se usa temporalmente en memoria para limitar abusos; no conservamos un registro de solicitudes con direcciones IP.
 
 Los duelos en línea, la búsqueda de rivales, los puntos y las invitaciones a duelos han finalizado. Sus resultados no pasan a la clasificación de supervivencia. Nuestro servidor ya no acepta tokens de dispositivo ni envía notificaciones de duelo. Las versiones anteriores pueden incluir Firebase Cloud Messaging, para el que Google puede crear un token del dispositivo; recomendamos actualizar el juego. Los recordatorios de territorios son independientes: se crean en el dispositivo y pueden desactivarse en el juego o en los ajustes de Android.
 

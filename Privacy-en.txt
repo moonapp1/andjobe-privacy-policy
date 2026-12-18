@@ -1,7 +1,7 @@
 Privacy policy
 
 ANDJOBE: Zombie World · Clement007
-Updated: 18 December 2026
+Updated: 19 December 2026
 
 Delete data or send a privacy request
 
@@ -27,7 +27,7 @@ When you play as a guest, the game creates a random installation key, keeps it o
 
 Google sign-in uses Android Credential Manager and Firebase Authentication. Google processes your Google account identifier, email address, name, profile picture and technical sign-in data. Our server checks the sign-in token and stores a one-way hash of the Firebase user ID linked to a random player ID. It does not store your email address, name or picture.
 
-Our Event server stores your player ID, public player number, best survival time in milliseconds, wave reached, the order in which results were received and season rewards, including whether a reward was delivered and a random identifier of the campaign that received it. Data about an attempt in progress is held temporarily in memory. Anyone can see the public number, rank, time, wave and crystal prize in the ranking; email addresses, keys and sign-in IDs are not shown. The server is operated by Clement007 on Contabo hosting in Singapore. Your IP address is used temporarily in memory to limit abusive requests; we do not keep a request log of IP addresses.
+Our Event server stores your player ID, public player number, the leaderboard name you choose, best survival time in milliseconds, wave reached, the order in which results were received and season rewards, including whether a reward was delivered and a random identifier of the campaign that received it. Data about an attempt in progress is held temporarily in memory. Anyone can see the name or public number, rank, time, wave and crystal prize in the ranking; email addresses, keys and sign-in IDs are not shown. Names are checked by a filter for offensive words, and we may hide a name that breaks the rules. The server is operated by Clement007 on Contabo hosting in Singapore. Your IP address is used temporarily in memory to limit abusive requests; we do not keep a request log of IP addresses.
 
 Online duels, matchmaking, duel points and duel invitations have been discontinued. Duel results are not transferred to the survival ranking. Our server no longer accepts device tokens or sends duel notifications. Earlier game versions may still contain Firebase Cloud Messaging, for which Google can create a device token; updating the game is recommended. Territory reminders are separate: they are created on your device and can be turned off in the game or Android settings.
 
